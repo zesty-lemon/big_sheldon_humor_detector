@@ -7,7 +7,6 @@ from sklearn.preprocessing import StandardScaler
 
 from imblearn.pipeline import Pipeline as ImbPipeline
 
-import corpus_loader
 
 import constants as c
 from typing import Dict, Tuple
